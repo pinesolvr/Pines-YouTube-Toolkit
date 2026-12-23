@@ -1,34 +1,11 @@
-[README.md](https://github.com/user-attachments/files/36782906/README.md)
-<p align="center"><img src="docs/banner.png" alt="Pines YouTube Toolkit"></p>
+# Pines YouTube Toolkit
 
-<p align="center">
-  <a href="https://github.com/pinesolvr/Pines-YouTube-Toolkit/releases/latest"><img src="https://img.shields.io/github/v/release/pinesolvr/Pines-YouTube-Toolkit?label=latest&color=2e8ff0" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/Opera-supported-2e8ff0" alt="Opera">
-  <img src="https://img.shields.io/badge/Chrome-supported-2e8ff0" alt="Chrome">
-</p>
+A browser extension for Opera and Chrome that puts one menu on YouTube. Change how the site looks, hide what gets in your way, and add tools YouTube does not give you. Click the pine tree at the top right of YouTube to start.
 
-<p align="center">
-  <a href="https://github.com/pinesolvr/Pines-YouTube-Toolkit/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
-  <a href="#install">Install</a> &nbsp;·&nbsp;
-  <a href="#what-you-get">Features</a> &nbsp;·&nbsp;
-  <a href="#help">Help</a> &nbsp;·&nbsp;
-  <a href="CHANGELOG.md">Update log</a>
-</p>
-
-A browser extension that puts one menu on YouTube. Change how the site looks, hide what gets in your way, and add tools YouTube does not give you. Click the pine tree at the top right of YouTube to start.
-
-## A look inside
-
-| Home | Appearance |
-| --- | --- |
-| ![Home](docs/home.png) | ![Appearance](docs/appearance.png) |
-
-| Stats (sample data) | Menu style |
-| --- | --- |
-| ![Stats](docs/stats.png) | ![Menu style](docs/menu-style.png) |
+**[Download the latest release](https://github.com/pinesolvr/Pines-YouTube-Toolkit/releases/latest)** · [Update log](CHANGELOG.md)
 
 ## Install
-1. Download the ZIP from the [latest release](https://github.com/pinesolvr/Pines-YouTube-Toolkit/releases/latest).
+1. Download the ZIP from the latest release.
 2. Unzip it into a folder you will keep.
 3. Open `opera://extensions` or `chrome://extensions`.
 4. Turn on **Developer mode**.
